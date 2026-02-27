@@ -148,7 +148,7 @@ if __name__ == "__main__":
 
         state = {"messages": [HumanMessage(content=user_input)]}
         result = chatbot.invoke(state, config=config)
-        seen = print_new_messages(result["messages"], 1)  # skip the initial HumanMessage
+        seen = print_new_messages(result["messages"], 1)  # skip the initial HumanMessage¸
 
         # Handle interrupts in a loop (multiple tools may interrupt)
         while True:
